@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christmas Hitster – Host</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main>
+  <h1>❄️ Christmas Hitster <small>host controls</small></h1>
+  <div id="err" class="err" hidden></div>
+
+  <section class="card">
+    <h2>1 · Spotify</h2>
+    <button id="login">Login with Spotify</button>
+    <span id="status">Not logged in</span>
+  </section>
+
+  <section class="card">
+    <h2>2 · Lobby &amp; connection</h2>
+    <button id="opens">Open Big Screen (lobby + QR)</button>
+    <button id="check">Check Connection</button>
+    <p>Players join at: <b id="joininfo">…</b></p>
+    <p id="pcount">0 players · 0 phones connected</p>
+    <div id="roster" class="roster"></div>
+    <div id="net" class="net" hidden></div>
+  </section>
+
+  <section class="card">
+    <h2>3 · Prepare songs</h2>
+    <button id="prep" disabled>Prepare songs</button>
+    <button id="test" disabled>Test Audio</button>
+    <progress id="prog" value="0" max="1" hidden></progress>
+    <div id="log" class="log"></div>
+  </section>
+
+  <section class="card" id="picker" hidden>
+    <h2>4 · Choose the songs <small>(4 easy · 3 medium · 3 hard)</small></h2>
+    <p class="hint">Number = clip start in seconds (medium/hard should be the chorus). Press ▶ to preview 6 seconds from there and adjust.</p>
+    <div class="search"><input id="q" type="search" placeholder="Search Spotify to add a song (title or artist)…"><button id="search">Search</button></div>
+    <div id="results" class="results"></div>
+    <div id="pick-cols" class="cols"></div>
+    <button id="auto">Auto-pick</button>
+    <button id="start" disabled>Start Game ▶ (opens big screen)</button>
+  </section>
+
+  <section class="card" id="game" hidden>
+    <h2>5 · Game</h2>
+    <p id="round" class="big">—</p>
+    <p id="answered" class="big"></p>
+    <div class="row">
+      <button id="play" disabled>▶ Play</button>
+      <button id="replay" disabled>↻ Replay Clip</button>
+      <button id="plus" disabled>+3 Seconds</button>
+      <button id="reveal" disabled>Reveal</button>
+      <button id="stop" disabled>⏸ Stop music</button>
+      <button id="nextr" disabled>Next Round ▶</button>
+    </div>
+    <p id="clip" class="big">Clip so far: 0 seconds</p>
+    <div id="answer" class="answer" hidden>
+      <img id="art" alt="">
+      <div><h3 id="a-title"></h3><p id="a-artist"></p><p id="a-year" class="big"></p><p id="a-fact" class="fact"></p></div>
+    </div>
+  </section>
+</main>
+<div class="snow" aria-hidden="true"></div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+</body></html>

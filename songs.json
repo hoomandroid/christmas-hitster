@@ -1,0 +1,413 @@
+[
+  {
+    "id": "e01",
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "year": 1994,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e02",
+    "title": "Last Christmas",
+    "artist": "Wham!",
+    "year": 1984,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e03",
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "year": 1957,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e04",
+    "title": "Rockin' Around the Christmas Tree",
+    "artist": "Brenda Lee",
+    "year": 1958,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e05",
+    "title": "Santa Claus Is Comin' to Town",
+    "artist": "Bruce Springsteen",
+    "year": 1981,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e06",
+    "title": "White Christmas",
+    "artist": "Bing Crosby",
+    "year": 1942,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e07",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "year": 1959,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e08",
+    "title": "Feliz Navidad",
+    "artist": "Jos\u00e9 Feliciano",
+    "year": 1970,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e09",
+    "title": "Santa Tell Me",
+    "artist": "Ariana Grande",
+    "year": 2013,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e10",
+    "title": "It's Beginning to Look a Lot Like Christmas",
+    "artist": "Michael Bubl\u00e9",
+    "year": 2011,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e11",
+    "title": "Christmas in Our Hearts",
+    "artist": "Jose Mari Chan",
+    "year": 1990,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false,
+    "searchHint": "Filipino Christmas",
+    "funFact": "Filipinos start playing Christmas music in September, known as the 'Ber' months!"
+  },
+  {
+    "id": "e12",
+    "title": "Underneath the Tree",
+    "artist": "Kelly Clarkson",
+    "year": 2013,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": false
+  },
+  {
+    "id": "e13",
+    "title": "A Holly Jolly Christmas",
+    "artist": "Burl Ives",
+    "year": 1964,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": true
+  },
+  {
+    "id": "e14",
+    "title": "Jingle Bells",
+    "artist": "Frank Sinatra",
+    "year": 1957,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": true
+  },
+  {
+    "id": "e15",
+    "title": "Frosty the Snowman",
+    "artist": "Jimmy Durante",
+    "year": 1969,
+    "difficulty": "easy",
+    "startSeconds": 5,
+    "spare": true
+  },
+  {
+    "id": "m16",
+    "title": "Do They Know It's Christmas?",
+    "artist": "Band Aid",
+    "year": 1984,
+    "difficulty": "medium",
+    "startSeconds": 70,
+    "spare": false
+  },
+  {
+    "id": "m17",
+    "title": "Fairytale of New York",
+    "artist": "The Pogues",
+    "year": 1987,
+    "difficulty": "medium",
+    "startSeconds": 108,
+    "spare": false
+  },
+  {
+    "id": "m18",
+    "title": "Merry Xmas Everybody",
+    "artist": "Slade",
+    "year": 1973,
+    "difficulty": "medium",
+    "startSeconds": 37,
+    "spare": false
+  },
+  {
+    "id": "m19",
+    "title": "Driving Home for Christmas",
+    "artist": "Chris Rea",
+    "year": 1988,
+    "difficulty": "medium",
+    "startSeconds": 33,
+    "spare": false
+  },
+  {
+    "id": "m20",
+    "title": "Wonderful Christmastime",
+    "artist": "Paul McCartney",
+    "year": 1979,
+    "difficulty": "medium",
+    "startSeconds": 40,
+    "spare": false
+  },
+  {
+    "id": "m21",
+    "title": "Happy Xmas (War Is Over)",
+    "artist": "John Lennon",
+    "year": 1971,
+    "difficulty": "medium",
+    "startSeconds": 74,
+    "spare": false
+  },
+  {
+    "id": "m22",
+    "title": "Mistletoe",
+    "artist": "Justin Bieber",
+    "year": 2011,
+    "difficulty": "medium",
+    "startSeconds": 47,
+    "spare": false
+  },
+  {
+    "id": "m23",
+    "title": "Step Into Christmas",
+    "artist": "Elton John",
+    "year": 1973,
+    "difficulty": "medium",
+    "startSeconds": 45,
+    "spare": false
+  },
+  {
+    "id": "m24",
+    "title": "Christmas (Baby Please Come Home)",
+    "artist": "Darlene Love",
+    "year": 1963,
+    "difficulty": "medium",
+    "startSeconds": 40,
+    "spare": false
+  },
+  {
+    "id": "m25",
+    "title": "Sleigh Ride",
+    "artist": "The Ronettes",
+    "year": 1963,
+    "difficulty": "medium",
+    "startSeconds": 38,
+    "spare": false
+  },
+  {
+    "id": "m26",
+    "title": "Blue Christmas",
+    "artist": "Elvis Presley",
+    "year": 1957,
+    "difficulty": "medium",
+    "startSeconds": 28,
+    "spare": false
+  },
+  {
+    "id": "m27",
+    "title": "Ang Pasko Ay Sumapit",
+    "artist": null,
+    "year": null,
+    "difficulty": "medium",
+    "startSeconds": 15,
+    "spare": false,
+    "searchHint": "Filipino Christmas",
+    "funFact": "A beloved Filipino carol, often heard around Simbang Gabi, the nine dawn masses before Christmas."
+  },
+  {
+    "id": "m28",
+    "title": "Santa Claus Is Back in Town",
+    "artist": "Elvis Presley",
+    "year": 1957,
+    "difficulty": "medium",
+    "startSeconds": 30,
+    "spare": true
+  },
+  {
+    "id": "m29",
+    "title": "Christmas Lights",
+    "artist": "Coldplay",
+    "year": 2010,
+    "difficulty": "medium",
+    "startSeconds": 62,
+    "spare": true
+  },
+  {
+    "id": "m30",
+    "title": "Merry Christmas Everyone",
+    "artist": "Shakin' Stevens",
+    "year": 1985,
+    "difficulty": "medium",
+    "startSeconds": 50,
+    "spare": true
+  },
+  {
+    "id": "h31",
+    "title": "Christmas Wrapping",
+    "artist": "The Waitresses",
+    "year": 1981,
+    "difficulty": "hard",
+    "startSeconds": 45,
+    "spare": false
+  },
+  {
+    "id": "h32",
+    "title": "Lonely This Christmas",
+    "artist": "Mud",
+    "year": 1974,
+    "difficulty": "hard",
+    "startSeconds": 35,
+    "spare": false
+  },
+  {
+    "id": "h33",
+    "title": "I Wish It Could Be Christmas Everyday",
+    "artist": "Wizzard",
+    "year": 1973,
+    "difficulty": "hard",
+    "startSeconds": 35,
+    "spare": false
+  },
+  {
+    "id": "h34",
+    "title": "Mele Kalikimaka",
+    "artist": "Bing Crosby",
+    "year": 1950,
+    "difficulty": "hard",
+    "startSeconds": 14,
+    "spare": false
+  },
+  {
+    "id": "h35",
+    "title": "Little Saint Nick",
+    "artist": "The Beach Boys",
+    "year": 1963,
+    "difficulty": "hard",
+    "startSeconds": 40,
+    "spare": false
+  },
+  {
+    "id": "h36",
+    "title": "Santa Baby",
+    "artist": "Eartha Kitt",
+    "year": 1953,
+    "difficulty": "hard",
+    "startSeconds": 10,
+    "spare": false
+  },
+  {
+    "id": "h37",
+    "title": "Please Come Home for Christmas",
+    "artist": "Charles Brown",
+    "year": 1960,
+    "difficulty": "hard",
+    "startSeconds": 12,
+    "spare": false
+  },
+  {
+    "id": "h38",
+    "title": "Pasko Na Naman",
+    "artist": null,
+    "year": null,
+    "difficulty": "hard",
+    "startSeconds": 20,
+    "spare": false,
+    "searchHint": "Filipino Christmas",
+    "funFact": "Filipinos celebrate Noche Buena, a big family feast at midnight on Christmas Eve."
+  },
+  {
+    "id": "h39",
+    "title": "Christmas Time Is Here",
+    "artist": "Vince Guaraldi Trio",
+    "year": 1965,
+    "difficulty": "hard",
+    "startSeconds": 15,
+    "spare": false
+  },
+  {
+    "id": "h40",
+    "title": "Winter Wonderland",
+    "artist": "Ella Fitzgerald",
+    "year": 1960,
+    "difficulty": "hard",
+    "startSeconds": 10,
+    "spare": false
+  },
+  {
+    "id": "h41",
+    "title": "Christmas Eve (Sarajevo 12/24)",
+    "artist": "Trans-Siberian Orchestra",
+    "year": 1995,
+    "difficulty": "hard",
+    "startSeconds": 55,
+    "spare": false
+  },
+  {
+    "id": "h42",
+    "title": "Baby, It's Cold Outside",
+    "artist": "Ella Fitzgerald",
+    "year": 1949,
+    "difficulty": "hard",
+    "startSeconds": 30,
+    "spare": false
+  },
+  {
+    "id": "h43",
+    "title": "Merry Christmas Darling",
+    "artist": "Carpenters",
+    "year": 1970,
+    "difficulty": "hard",
+    "startSeconds": 20,
+    "spare": true
+  },
+  {
+    "id": "h44",
+    "title": "Run Rudolph Run",
+    "artist": "Chuck Berry",
+    "year": 1958,
+    "difficulty": "hard",
+    "startSeconds": 15,
+    "spare": true
+  },
+  {
+    "id": "h45",
+    "title": "Zat You, Santa Claus?",
+    "artist": "Louis Armstrong",
+    "year": 1953,
+    "difficulty": "hard",
+    "startSeconds": 20,
+    "spare": true
+  }
+]

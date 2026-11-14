@@ -1,0 +1,4 @@
+.env
+node_modules
+uri-cache.json
+custom-songs.json
